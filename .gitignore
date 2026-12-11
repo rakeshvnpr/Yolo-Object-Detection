@@ -1,0 +1,6 @@
+yolo_env/
+__pycache__/
+*.py[cod]
+*.pt
+output/*
+!output/.gitkeep
